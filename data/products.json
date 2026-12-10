@@ -1,0 +1,42 @@
+[
+    {
+        "sku": "FW001",
+        "name": "Face Wash",
+        "cost_price": 300,
+        "current_price": 500,
+        "floor_price": 400,
+        "target_margin": 25
+    },
+    {
+        "sku": "SH002",
+        "name": "Shampoo",
+        "cost_price": 180,
+        "current_price": 350,
+        "floor_price": 250,
+        "target_margin": 20
+    },
+    {
+        "sku": "SP003",
+        "name": "Sunscreen",
+        "cost_price": 250,
+        "current_price": 600,
+        "floor_price": 400,
+        "target_margin": 30
+    },
+    {
+        "sku": "MC004",
+        "name": "Moisturizer",
+        "cost_price": 200,
+        "current_price": 400,
+        "floor_price": 280,
+        "target_margin": 25
+    },
+    {
+        "sku": "LB005",
+        "name": "Lip Balm",
+        "cost_price": 60,
+        "current_price": 150,
+        "floor_price": 90,
+        "target_margin": 30
+    }
+]

@@ -1,0 +1,102 @@
+{
+    "FW001": [
+        {
+            "platform": "Amazon",
+            "price": 470,
+            "in_stock": true,
+            "shipping_fee": 0
+        },
+        {
+            "platform": "Blinkit",
+            "price": 450,
+            "in_stock": true,
+            "shipping_fee": 0
+        },
+        {
+            "platform": "Zepto",
+            "price": 420,
+            "in_stock": false,
+            "shipping_fee": 0
+        }
+    ],
+    "SH002": [
+        {
+            "platform": "Amazon",
+            "price": 370,
+            "in_stock": true,
+            "shipping_fee": 0
+        },
+        {
+            "platform": "Blinkit",
+            "price": 380,
+            "in_stock": true,
+            "shipping_fee": 10
+        },
+        {
+            "platform": "Zepto",
+            "price": 360,
+            "in_stock": true,
+            "shipping_fee": 0
+        }
+    ],
+    "SP003": [
+        {
+            "platform": "Amazon",
+            "price": 380,
+            "in_stock": true,
+            "shipping_fee": 0
+        },
+        {
+            "platform": "Blinkit",
+            "price": 390,
+            "in_stock": true,
+            "shipping_fee": 0
+        },
+        {
+            "platform": "Zepto",
+            "price": 370,
+            "in_stock": false,
+            "shipping_fee": 0
+        }
+    ],
+    "MC004": [
+        {
+            "platform": "Amazon",
+            "price": 320,
+            "in_stock": true,
+            "shipping_fee": 60
+        },
+        {
+            "platform": "Blinkit",
+            "price": 350,
+            "in_stock": true,
+            "shipping_fee": 10
+        },
+        {
+            "platform": "Zepto",
+            "price": 365,
+            "in_stock": true,
+            "shipping_fee": 0
+        }
+    ],
+    "LB005": [
+        {
+            "platform": "Amazon",
+            "price": 90,
+            "in_stock": true,
+            "shipping_fee": 0
+        },
+        {
+            "platform": "Blinkit",
+            "price": 110,
+            "in_stock": true,
+            "shipping_fee": 0
+        },
+        {
+            "platform": "Zepto",
+            "price": 100,
+            "in_stock": true,
+            "shipping_fee": 0
+        }
+    ]
+}
