@@ -3,6 +3,17 @@
 A competitor-aware pricing agent for D2C brands, built using Python,
 LangGraph, SQLite, and Streamlit.
 
+## Live Demo
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dynamic-competitor-price-matching-agent.streamlit.app/)
+
+**Live Application:** https://dynamic-competitor-price-matching-agent.streamlit.app/
+
+**GitHub Repository:** https://github.com/Sanka-Vamsi-Akshay/dynamic-pricing-agent
+
+The application is deployed on Streamlit Community Cloud.
+No local installation is required to explore the live demo.
+
 ## Problem Statement
 
 D2C brands lose sales to quick-commerce and marketplace rivals
